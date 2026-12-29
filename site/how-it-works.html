@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works – Example static site</title>
+  <meta name="description" content="How a request travels from a visitor’s browser to a folder on your computer.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="index.html">Example static site</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html" aria-current="page">How it works</a>
+      <a href="make-it-yours.html">Make it yours</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>How a request gets here</h1>
+    <p class="lead">Your computer opens the connection to Ductly, so visitors can reach the site without any inbound port being opened on your network.</p>
+
+    <img src="images/request-path.svg" width="800" height="340" alt="Diagram. A visitor’s browser sends an HTTPS request to Ductly. Ductly passes it through a tunnel, which your computer opened, to the ductly command, which reads the site folder.">
+
+    <ol>
+      <li><strong>You start the tunnel.</strong> <code>ductly files ./site</code> serves the folder on your computer and connects out to Ductly over an encrypted connection.</li>
+      <li><strong>A visitor opens your address.</strong> Their browser makes an ordinary HTTPS request to Ductly. The certificate is taken care of for you.</li>
+      <li><strong>The request comes through the tunnel.</strong> The <code>ductly</code> command reads the file from the folder and sends it back the same way.</li>
+    </ol>
+
+    <h2>What that means in practice</h2>
+    <ul>
+      <li>Edits are live as soon as you save. Visitors see them when they reload, with no deploy step.</li>
+      <li>If your computer sleeps or disconnects, or you stop the command, the site goes offline until the tunnel is running again.</li>
+      <li>Everything in the folder is public, including hidden files. Share a folder that holds only the site.</li>
+    </ul>
+  </main>
+
+  <footer>
+    Served with <a href="https://ductly.io">Ductly</a>.
+    <a href="https://github.com/ductly/example-static-site">Get the source on GitHub</a>.
+  </footer>
+</body>
+</html>

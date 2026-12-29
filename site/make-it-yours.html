@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make it yours – Example static site</title>
+  <meta name="description" content="Edit this example or serve your own static site with Ductly.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="index.html">Example static site</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="make-it-yours.html" aria-current="page">Make it yours</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Put your own pages online</h1>
+    <p class="lead">Ductly serves whatever files are in the folder, so you can edit these pages or point it at a different site.</p>
+
+    <h2>Edit this one</h2>
+    <p>Open <code>site/index.html</code> in a text editor, change the heading, save it and reload the page. Colors and type are in <code>site/style.css</code>, and the two illustrations are SVG files in <code>site/images</code>.</p>
+
+    <h2>Add a page</h2>
+    <p>Copy one of the HTML files in <code>site</code> and give it a new name. A file called <code>contact.html</code> appears at <code>/contact.html</code>. Then add a link to it in the navigation of each page.</p>
+
+    <h2>Serve a site you already have</h2>
+    <p>If you use a static site generator, build the site as usual and share the output folder:</p>
+    <pre tabindex="0"><code>ductly files ./dist</code></pre>
+    <p>A folder’s <code>index.html</code> is served as its front page. A folder without one shows a list of its files.</p>
+
+    <h2>Go further</h2>
+    <p>The <a href="https://app.ductly.io/docs">Ductly documentation</a> covers choosing your own address, custom domains and password protection.</p>
+  </main>
+
+  <footer>
+    Served with <a href="https://ductly.io">Ductly</a>.
+    <a href="https://github.com/ductly/example-static-site">Get the source on GitHub</a>.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#f4bd3e"/>
+    </marker>
+  </defs>
+  <rect width="800" height="340" fill="#12302f"/>
+
+  <!-- Your computer -->
+  <rect x="530" y="24" width="250" height="292" rx="12" fill="none" stroke="#8fb3aa" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="655" y="64" font-size="27" fill="#b9d0c9">Your computer</text>
+
+  <!-- Boxes -->
+  <g fill="#eaf3ee">
+    <rect x="20" y="96" width="130" height="80" rx="9"/>
+    <rect x="270" y="96" width="130" height="80" rx="9"/>
+    <rect x="548" y="96" width="214" height="80" rx="9"/>
+    <rect x="548" y="222" width="214" height="74" rx="9"/>
+  </g>
+  <g font-size="28" font-weight="600" fill="#16302c">
+    <text x="85" y="146">Visitor</text>
+    <text x="335" y="146">Ductly</text>
+  </g>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="26" font-weight="600" fill="#16302c">
+    <text x="655" y="145">ductly files</text>
+    <text x="655" y="268">./site</text>
+  </g>
+
+  <!-- Request path -->
+  <g stroke="#f4bd3e" stroke-width="5" fill="none">
+    <path d="M156 136H264" marker-end="url(#tip)"/>
+    <path d="M406 136H542" marker-end="url(#tip)"/>
+    <path d="M655 180V216" marker-end="url(#tip)"/>
+  </g>
+  <g font-size="27" fill="#f4bd3e">
+    <text x="208" y="118">HTTPS</text>
+    <text x="465" y="118">Tunnel</text>
+  </g>
+
+  <text x="265" y="246" font-size="27" fill="#b9d0c9">Your computer opens the tunnel,</text>
+  <text x="265" y="282" font-size="27" fill="#b9d0c9">so no inbound port is needed.</text>
+</svg>
