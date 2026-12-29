@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#12302f"/>
+
+  <!-- Window and skyline -->
+  <rect x="608" y="48" width="484" height="294" rx="6" fill="#eaf3ee"/>
+  <clipPath id="pane"><rect x="620" y="60" width="460" height="270"/></clipPath>
+  <g clip-path="url(#pane)">
+    <rect x="620" y="60" width="460" height="270" fill="#0b2223"/>
+    <circle cx="1010" cy="116" r="24" fill="#eaf3ee"/>
+    <rect x="620" y="232" width="46" height="98" fill="#1f5150"/>
+    <rect x="629" y="268" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="643" y="268" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="643" y="290" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="643" y="312" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="666" y="235" width="54" height="95" fill="#1f5150"/>
+    <rect x="689" y="249" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="675" y="271" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="703" y="271" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="675" y="293" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="689" y="293" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="703" y="293" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="720" y="259" width="54" height="71" fill="#1a4746"/>
+    <rect x="757" y="273" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="729" y="295" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="743" y="295" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="774" y="233" width="38" height="97" fill="#1a4746"/>
+    <rect x="797" y="247" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="797" y="269" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="797" y="291" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="797" y="313" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="812" y="265" width="54" height="65" fill="#1f5150"/>
+    <rect x="821" y="279" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="849" y="279" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="866" y="262" width="46" height="68" fill="#255e5b"/>
+    <rect x="889" y="298" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="912" y="175" width="62" height="155" fill="#1a4746"/>
+    <rect x="921" y="189" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="963" y="189" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="921" y="211" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="935" y="211" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="921" y="233" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="949" y="233" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="921" y="255" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="949" y="277" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="963" y="277" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="974" y="233" width="38" height="97" fill="#1a4746"/>
+    <rect x="983" y="247" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="983" y="269" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="983" y="313" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="997" y="313" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1012" y="224" width="46" height="106" fill="#255e5b"/>
+    <rect x="1035" y="260" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1035" y="282" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1021" y="304" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1058" y="193" width="22" height="137" fill="#1f5150"/>
+    <rect x="1067" y="251" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1067" y="273" width="6" height="9" fill="#f4bd3e"/>
+    <rect x="1067" y="317" width="6" height="9" fill="#f4bd3e"/>
+  </g>
+  <path d="M850 60v270" stroke="#eaf3ee" stroke-width="10"/>
+  <rect x="592" y="336" width="516" height="16" rx="4" fill="#cbd6cf"/>
+
+  <!-- Lamp -->
+  <path d="M118 214 L30 430 H322 L206 214Z" fill="#f4bd3e" opacity=".16"/>
+  <path d="M96 430V150q0-26 26-26h22" fill="none" stroke="#eaf3ee" stroke-width="8"/>
+  <path d="M140 132h44l30 82H110z" fill="#f4bd3e"/>
+  <rect x="62" y="418" width="70" height="12" rx="4" fill="#eaf3ee"/>
+
+  <!-- Desk -->
+  <rect y="430" width="1200" height="90" fill="#c9824a"/>
+  <rect y="430" width="1200" height="10" fill="#e09a60"/>
+
+  <!-- Cable from the laptop out through the window -->
+  <path d="M536 422 C600 422 566 300 640 322 S760 236 850 262 S980 200 1080 226" fill="none" stroke="#f4bd3e" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Laptop showing a small web page -->
+  <rect x="270" y="236" width="270" height="180" rx="10" fill="#eaf3ee"/>
+  <rect x="282" y="248" width="246" height="156" rx="3" fill="#0b2223"/>
+  <rect x="302" y="268" width="120" height="16" rx="3" fill="#f4bd3e"/>
+  <rect x="302" y="296" width="190" height="8" rx="3" fill="#8fb3aa"/>
+  <rect x="302" y="312" width="160" height="8" rx="3" fill="#8fb3aa"/>
+  <rect x="302" y="336" width="60" height="48" rx="3" fill="#2f7a70"/>
+  <rect x="374" y="336" width="60" height="48" rx="3" fill="#2f7a70"/>
+  <rect x="446" y="336" width="60" height="48" rx="3" fill="#2f7a70"/>
+  <path d="M236 414h338l-14 18H250z" fill="#cbd6cf"/>
+
+  <!-- Mug -->
+  <path d="M690 384h50v36q0 10-10 10h-30q-10 0-10-10z" fill="#eaf3ee"/>
+  <path d="M740 394h8q12 0 12 11t-12 11h-8" fill="none" stroke="#eaf3ee" stroke-width="7"/>
+</svg>

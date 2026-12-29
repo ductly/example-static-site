@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example static site, served with Ductly</title>
+  <meta name="description" content="A small static site served from someone’s own computer with Ductly.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="index.html">Example static site</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="make-it-yours.html">Make it yours</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>This site is served from someone’s own computer</h1>
+    <p class="lead">There is no hosting provider and nothing was uploaded. The pages are files in a folder, and Ductly gives that folder a public HTTPS address.</p>
+
+    <img src="images/desk.svg" width="1200" height="520" alt="A laptop on a desk at night, with a cable running from it out of the window toward a city skyline.">
+
+    <p class="address" id="address">Your browser fetched this page from a folder of plain HTML files.</p>
+
+    <h2>One command puts it online</h2>
+    <pre tabindex="0"><code>ductly files ./site</code></pre>
+    <p>That command prints the address to share. The site stays up for as long as the command keeps running.</p>
+    <p><a href="how-it-works.html">See how a request gets here</a>, or <a href="make-it-yours.html">put your own pages online</a>.</p>
+
+    <script>
+      // Show the address this copy of the site is being served from.
+      (function () {
+        var host = location.hostname;
+        if (!host) return; // opened straight from disk
+        var line = document.getElementById("address");
+        var local = host === "localhost" || host === "127.0.0.1";
+        var name = document.createElement("strong");
+        name.textContent = host;
+        line.replaceChildren(
+          "You are reading this at ", name,
+          local ? ", which only this computer can reach." : "."
+        );
+      })();
+    </script>
+  </main>
+
+  <footer>
+    Served with <a href="https://ductly.io">Ductly</a>.
+    <a href="https://github.com/ductly/example-static-site">Get the source on GitHub</a>.
+  </footer>
+</body>
+</html>

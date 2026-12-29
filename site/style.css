@@ -1,0 +1,73 @@
+:root {
+  --paper: #f4f6f2;
+  --ink: #16302c;
+  --soft: #4b625d;
+  --line: #cbd6cf;
+  --night: #12302f;
+  --lamp: #f4bd3e;
+  --link: #0b6b5d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+header, main, footer {
+  width: min(100% - 2.5rem, 62rem);
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  align-items: baseline;
+  padding-block: 1.5rem;
+}
+
+header .name { margin-right: auto; font-weight: 700; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+nav a { padding-block: 0.25rem; color: var(--soft); text-decoration: none; }
+nav a:hover { color: var(--ink); text-decoration: underline; }
+nav a[aria-current] { color: var(--ink); box-shadow: inset 0 -3px var(--lamp); }
+
+a { color: var(--link); text-underline-offset: 0.2em; }
+a:focus-visible, pre:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+
+h1 {
+  max-width: 18ch;
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+h2 { margin: 3rem 0 0.5rem; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.01em; }
+p, ol, ul { max-width: 62ch; }
+li + li { margin-top: 0.5rem; }
+.lead { font-size: 1.25rem; color: var(--soft); }
+
+img { display: block; width: 100%; height: auto; margin-block: 2rem; border-radius: 0.75rem; }
+
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+p code, li code { padding: 0.1em 0.35em; border-radius: 0.25rem; background: #e3eae4; overflow-wrap: anywhere; }
+
+pre {
+  max-width: 44rem;
+  overflow-x: auto;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--night);
+  color: #eaf3ee;
+}
+
+.address { padding-left: 1rem; border-left: 4px solid var(--lamp); }
+.address strong { overflow-wrap: anywhere; }
+
+footer { margin-top: 4rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--soft); }
